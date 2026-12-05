@@ -79,4 +79,4 @@ public/img/ imagens do site
 
 ## Créditos das imagens
 
-As ilustrações em `public/img` são de terceiros e foram usadas apenas neste trabalho acadêmico. **Preencher** com a fonte e o autor de cada uma antes de publicar o repositório.
+As ilustrações em `public/img` são de terceiros e foram usadas apenas neste trabalho acadêmico. 
